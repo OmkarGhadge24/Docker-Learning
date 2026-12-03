@@ -34,7 +34,7 @@ const App = () => {
     if (!username) return undefined;
 
     const provider = new SocketIOProvider(
-      "http://localhost:3000",
+      "/",
       "monaco",
       ydoc,
       { autoConnect: true },
